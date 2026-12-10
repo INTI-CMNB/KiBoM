@@ -150,7 +150,10 @@ def writeVariant(input_file, output_dir, output_file, variant, preferences):
 
 
 def main():
-    locale.setlocale(locale.LC_ALL, '')
+    try:
+        locale.setlocale(locale.LC_ALL, '')
+    except Exception:
+        print("Failed to set the locale!")
 
     prog = 'KiBOM_CLI.py'
     if __name__ == '__main__':
