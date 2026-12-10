@@ -1,3 +1,11 @@
+kibom.inti-cmnb (1.9.1-3) stable; urgency=medium
+
+  * Added command line option to skip : as delimiter
+  * Fixed changing field values via the complex_variant option
+  * Fixed Python 3.14 issues
+
+ -- Salvador Eduardo Tropea <salvador@inti.gob.ar>  Thu, 10 Dec 2026 13:10:00 -0300
+
 kibom.inti-cmnb (1.9.1-2) stable; urgency=medium
 
   * Fixes exclude_from_bom property not honored
