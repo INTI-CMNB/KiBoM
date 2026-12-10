@@ -156,6 +156,8 @@ class BomPref:
             return
 
         cf = ConfigParser.RawConfigParser(allow_no_value=True, delimiters=('=') if no_colon_sep else ('=', ':'))
+        # Disable Python 3.14 validation
+        cf._validate_key_contents = lambda key: None
         self.parser = cf
         cf.optionxform = str
 
@@ -241,6 +243,8 @@ class BomPref:
         file = os.path.abspath(file)
 
         cf = ConfigParser.RawConfigParser(allow_no_value=True)
+        # Disable Python 3.14 validation
+        cf._validate_key_contents = lambda key: None
         cf.optionxform = str
 
         cf.add_section(self.SECTION_GENERAL)
